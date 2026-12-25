@@ -6,7 +6,7 @@ const CACHE = 'greenmap-v1';
 const SHELL = [
   'GreenMap_App.html', 'EnergyHub.html', 'Energy_Scope.html',
   'Smart_Energy_Search.html', 'Govt_Schemes.html', 'offline.html',
-  'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-ember.png', 'qr-share.png', 'badge-96.png', 'n-payment.png', 'n-order.png', 'n-transit.png', 'n-outfor.png', 'n-delivered.png', 'n-star.png', 'n-shop.png', 'n-product.png', 'n-stock.png', 'n-offer.png', 'n-follower.png', 'n-cart.png', 'n-scheme.png', 'n-admin.png', 'n-hub.png', 'badge-ember.png', 'w-sun.png', 'w-cloud.png', 'w-partly.png', 'w-rain.png', 'w-heavy.png', 'w-storm.png', 'w-wind.png', 'w-heat.png', 'w-fog.png', 'w-snow.png', 'w-air.png', 'w-sunset.png', 'n-cancel.png', 'n-refund.png', 'n-delay.png', 'n-address.png', 'n-welcome.png', 'n-update.png'
+  'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'notif/icon-ember.png', 'qr-share.png', 'notif/badge-96.png', 'notif/n-payment.png', 'notif/n-order.png', 'notif/n-transit.png', 'notif/n-outfor.png', 'notif/n-delivered.png', 'notif/n-star.png', 'notif/n-shop.png', 'notif/n-product.png', 'notif/n-stock.png', 'notif/n-offer.png', 'notif/n-follower.png', 'notif/n-cart.png', 'notif/n-scheme.png', 'notif/n-admin.png', 'notif/n-hub.png', 'notif/badge-ember.png', 'notif/w-sun.png', 'notif/w-cloud.png', 'notif/w-partly.png', 'notif/w-rain.png', 'notif/w-heavy.png', 'notif/w-storm.png', 'notif/w-wind.png', 'notif/w-heat.png', 'notif/w-fog.png', 'notif/w-snow.png', 'notif/w-air.png', 'notif/w-sunset.png', 'notif/n-cancel.png', 'notif/n-refund.png', 'notif/n-delay.png', 'notif/n-address.png', 'notif/n-welcome.png', 'notif/n-update.png'
 ];
 const CDN_HOSTS = ['unpkg.com', 'www.gstatic.com', 'fonts.googleapis.com', 'fonts.gstatic.com'];
 
