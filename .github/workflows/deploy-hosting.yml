@@ -11,6 +11,7 @@ on:
       - "sw.js"
       - "manifest.webmanifest"
       - "*.png"
+      - "notif/**"
       - "firebase.json"
   workflow_dispatch:
 
